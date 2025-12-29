@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>WHOOP Callback</title>
+</head>
+<body>
+  <h1>WHOOP OAuth Callback</h1>
+  <p>Login erfolgreich. Du kannst dieses Fenster schließen.</p>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const code = params.get("code");
+
+    if (code) {
+      document.body.innerHTML += `<p>Authorization Code: <b>${code}</b></p>`;
+    }
+  </script>
+</body>
+</html>
